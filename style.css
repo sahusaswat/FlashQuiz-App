@@ -1,0 +1,610 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(67, 112, 87);
+}
+
+.navbar {
+    height: 20vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.icons {
+    height: 60px;
+    width: 220px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.resethighscore svg {
+    height: 55px;
+    width: 55px;
+}
+
+.resethighscore svg.svgdarkmode {
+    stroke: white;
+}
+
+.resethighscore svg:hover {
+    cursor: pointer;
+}
+
+.quizreset svg {
+    height: 52px;
+    width: 52px;
+}
+
+.quizreset svg.svgdarkmode {
+    stroke: white;
+}
+
+
+.quizreset svg:hover {
+    cursor: pointer;
+}
+
+.quizname {
+    height: 80px;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quizname h1 {
+    font-size: 55px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(47, 82, 73);
+    padding: 5px;
+    border-radius: 10px;
+    color: rgb(227, 222, 97);
+    box-shadow: 3px 2px 2px rgb(29, 47, 37)
+}
+
+.quizname h1.h1darkmode {
+    color: white;
+    background-color: #373737;
+    box-shadow: 3px 2px 2px rgb(71, 71, 71);
+}
+
+.darkmodetoggle {
+    height: 60px;
+    width: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(227, 222, 97);
+}
+
+.darkmodetoggle p {
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.sliderbox {
+    height: 25px;
+    width: 45px;
+    border-radius: 15px;
+    background-color: rgb(151, 176, 103);
+    border: 1px solid rgb(35, 62, 55);
+    display: flex;
+    align-items: center;
+    padding: 0px 1px;
+}
+
+.sliderbox.slidedarkmode {
+    background-color: #373737;
+    border: 1px solid white;
+}
+
+.ball {
+    height: 18px;
+    width: 18px;
+    border-radius: 15px;
+    background-color: rgb(227, 222, 97);
+}
+
+.ball.bgcodarkmode {
+    background-color: white;
+}
+
+.ball.darkmode {
+    transition: animation 0.7s ease;
+    animation: darkmode 0.1s linear forwards;
+}
+
+@keyframes darkmode {
+    from {
+        transform: translateX(0px);
+    }
+
+    to {
+        transform: translateX(22px);
+    }
+}
+
+.ball.defaultmode {
+    animation: defaultmode 0.1s linear forwards;
+}
+
+@keyframes defaultmode {
+    from {
+        transform: translateX(22px);
+    }
+
+    to {
+        transform: translateX(0px);
+    }
+}
+
+.sliderbox:hover {
+    cursor: pointer;
+}
+
+.highscore {
+    height: 50px;
+    width: 250px;
+    font-size: 35px;
+    margin-top: 5px;
+    margin-left: 80px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(227, 222, 97);
+}
+
+.currentscore {
+    height: 50px;
+    width: 160px;
+    font-size: 35px;
+    margin-top: 5px;
+    margin-right: 60px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(227, 222, 97);
+}
+
+.maincontainer {
+    height: 80vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.boundarycontainer {
+    height: 75vh;
+    width: 90vw;
+    background-color: rgb(151, 176, 103);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 15px;
+    flex-wrap: wrap;
+    box-shadow: 2px 2px 1px rgb(67, 112, 87);
+}
+
+.boundarycontainer.bcdarkmode {
+    background-color: #1E1E1E;
+    box-shadow: 2px 2px 1px rgb(71, 71, 71);
+}
+
+.questioncontainer {
+    height: 35vh;
+    width: 85vw;
+    background-color: rgb(227, 222, 97);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 2px 2px 1px rgb(67, 112, 87) inset;
+    font-size: 10px;
+}
+
+.questioncontainer.qcdarkmode {
+    background-color: #373737;
+    box-shadow: 2px 2px 1px rgb(71, 71, 71) inset;
+}
+
+.timer {
+    font-size: 20px;
+    margin: 6px;
+    color: black;
+    height: 25px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.serialnumber {
+    height: 60px;
+    width: 300px;
+    color: rgb(0, 0, 0);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 2px;
+}
+
+.number {
+    color: black;
+}
+
+.question {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+    width: 80vw;
+    color: rgb(0, 0, 0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+}
+
+.whitedarkmode {
+    color: white;
+}
+
+.question.nextquestion {
+    animation: nextquestion 1s infinite alternate;
+}
+
+@keyframes nextquestion {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+.optioncontainer {
+    height: 30vh;
+    width: 85vw;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.optionall {
+    height: 55px;
+    width: 30vw;
+    background-color: rgb(227, 222, 97);
+    border: 1px solid rgb(0, 0, 0);
+    margin: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 1px 2px 2px rgb(59, 59, 59);
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.optionall:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0px 0px 2px 1px rgb(201, 201, 95);
+    border: 1px solid yellow;
+}
+
+.optionchoice {
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+.bgdarkmodeoption {
+    background-color: #373737;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 10vh;
+    width: 50vw;
+}
+
+.next button {
+    height: 60px;
+    width: 160px;
+    font-size: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(227, 222, 97);
+    margin-top: 10px;
+    box-shadow: 2px 2px 2px grey;
+}
+
+.next button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.next button.buttondarkmode {
+    background-color: rgb(71, 71, 71);
+    color: white;
+    box-shadow: 2px 2px 2px rgb(105, 104, 104);
+}
+
+.optionall.correct {
+    background-color: rgb(202, 237, 164);
+    border: 2px solid lightgreen;
+    box-shadow: 2px 2px 2px rgb(54, 96, 10);
+    transform: scale(1.1);
+}
+
+.optionall.correct:hover {
+    background-color: rgb(202, 237, 164);
+    border: 2px solid lightgreen;
+    box-shadow: 2px 2px 2px rgb(54, 96, 10);
+}
+
+.optionall.wrong {
+    background-color: rgba(253, 112, 112, 0.523);
+    border: 2px solid rgba(255, 18, 18, 0.523);
+    box-shadow: 2px 2px 2px rgba(96, 10, 10, 0.523);
+    transform: scale(0.9);
+}
+
+.optional.wrong:hover {
+    background-color: rgba(253, 112, 112, 0.266);
+    border: 2px solid rgba(255, 18, 18, 0.237);
+    box-shadow: 2px 2px 2px rgba(96, 10, 10, 0.523);
+}
+
+.option1 {
+    background-color: rgb(227, 222, 97);
+    border: 1px solid rgb(0, 0, 0);
+    box-shadow: 1px 2px 2px rgb(59, 59, 59);
+}
+
+.option2 {
+    background-color: rgb(227, 222, 97);
+    border: 1px solid rgb(0, 0, 0);
+    box-shadow: 1px 2px 2px rgb(59, 59, 59);
+}
+
+.option3 {
+    background-color: rgb(227, 222, 97);
+    border: 1px solid rgb(0, 0, 0);
+    box-shadow: 1px 2px 2px rgb(59, 59, 59);
+}
+
+.option4 {
+    background-color: rgb(227, 222, 97);
+    border: 1px solid rgb(0, 0, 0);
+    box-shadow: 1px 2px 2px rgb(59, 59, 59);
+}
+
+.optiondarkmode {
+    background-color: #373737;
+    color: white;
+    box-shadow: 1px 2px 2px rgb(71, 71, 71);
+}
+
+.endingcontainer {
+    height: 50%;
+    width: 40%;
+    background-color: rgb(67, 112, 87);
+    box-shadow: 0px 0px 2px 2px rgb(227, 222, 97);
+    border: 2px solid rgb(29, 47, 37);
+    border-radius: 15px;
+    position: fixed;
+    top: 25%;
+    left: 30%;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: none;
+    padding: 10px 15px;
+}
+
+.enddarkmode {
+    color: white;
+    background-color: #373737;
+    border:  2px solid black;
+    box-shadow: 0px 0px 2px 2px rgb(59, 59, 59);
+}
+
+.quizendh1 {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quizendh1 h1 {
+    font-size: 45px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 5px;
+    border-radius: 10px;
+    color: rgb(227, 222, 97);
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quizendh1 h1.darkmodeh1 {
+    color: white;
+}
+
+.achievedscore {
+    margin-left: 5px;
+    padding: 0px 5px;
+    font-size: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(227, 222, 97);
+    height: 55px;
+    width: 100%;
+}
+
+.storedhighscore {
+    margin-left: 5px;
+    padding: 0px 5px;
+    font-size: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(227, 222, 97);
+    height: 55px;
+    width: 100%;
+}
+
+.dimbox {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.768);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+}
+
+.appear {
+    display: inline-block;
+}
+
+.playagain {
+    height: 55px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.playagain button {
+    height: 60px;
+    width: 250px;
+    font-size: 35px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(227, 222, 97);
+    box-shadow: 2px 2px 2px grey;
+}
+
+.playagain button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.playagain button.darkmodeendbutton {
+    background-color: rgb(71, 71, 71);
+    color: white;
+    box-shadow: 2px 2px 2px rgb(105, 104, 104);
+}
+
+.startingcontainer {
+    position: fixed;
+    top: 30%;
+    left: 35%;
+    height: 40%;
+    width: 30%;
+    background-color: rgb(67, 112, 87);
+    z-index: 9999;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0px 0px 2px 2px rgb(227, 222, 97);
+    padding: 10px 15px;
+}
+
+.startingcontainer.darkmodestartcon {
+    background-color: #373737;
+    border: 2px solid black;
+    box-shadow: 0px 0px 2px 2px lightgrey;
+}
+
+.quiznamestart {
+    height: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiznamestart h1 {
+    font-size: 55px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(47, 82, 73);
+    padding: 5px;
+    border-radius: 10px;
+    color: rgb(227, 222, 97);
+    box-shadow: 3px 2px 2px rgb(29, 47, 37)
+}
+
+.quiznamestart h1.darkmodeh1start {
+    color: white;
+    background-color: #373737;
+    box-shadow: 3px 2px 2px rgb(71, 71, 71);
+}
+
+.highscoreprev {
+    height: 60px;
+    width: 100%;
+    font-size: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(227, 222, 97);
+    padding: 0px 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.highscoreprev.dmhs {
+    color: white;
+}
+
+.start button {
+    height: 60px;
+    width: 150px;
+    font-size: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(227, 222, 97);
+    box-shadow: 2px 2px 2px grey;
+}
+
+.start button.darkmodestart {
+    background-color: rgb(71, 71, 71);
+    color: white;
+    box-shadow: 2px 2px 2px rgb(105, 104, 104);
+}
+
+.start button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.disappear {
+    display: none;
+}
+
+.endarkmode {
+    color: white;
+}

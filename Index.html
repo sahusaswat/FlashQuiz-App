@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashQuizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="startingcontainer">
+        <div class="quiznamestart">
+            <h1>TapIQ</h1>
+        </div>
+        <div class="highscoreprev"></div>
+        <div class="start">
+            <button>Start</button>
+        </div>
+    </div>
+    <div class="dimbox"></div>
+    <div class="endingcontainer">
+        <div class="quizendh1">
+            <h1>Quiz Ended!</h1>
+        </div>
+        <div class="achievedscore"></div>
+        <div class="storedhighscore"></div>
+        <div class="playagain">
+            <button>PlayAgain!</button>
+        </div>
+    </div>
+    <div class="navbar">
+        <div class="icons">
+            <div class="resethighscore">
+               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E3DE61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-list-restart-icon lucide-list-restart"><path d="M21 6H3"/><path d="M7 12H3"/><path d="M7 18H3"/><path d="M12 18a5 5 0 0 0 9-3 4.5 4.5 0 0 0-4.5-4.5c-1.33 0-2.54.54-3.41 1.41L11 14"/><path d="M11 10v4h4"/></svg>
+            </div>
+            <div class="quizreset">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E3DE61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-icon lucide-rotate-ccw"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            </div>
+        </div>
+        <div class="quizname">
+            <h1 class="tapiq">TapIQ</h1>
+        </div>
+        <div class="darkmodetoggle">
+            <p>DarkMode :</p>
+            <div class="sliderbox">
+                <div class="ball"></div>
+            </div>
+
+        </div>
+        <div class="highscore">High Score :</div>
+        <div class="currentscore">Score : 0</div>
+    </div>
+    <div class="maincontainer">
+        <div class="boundarycontainer">
+            <div class="questioncontainer">
+                <div class="serialnumber">
+                    <div class="timer">
+                        
+                    </div>
+                    <div class="number">
+
+                    </div>
+                </div>
+                <div class="question"> </div>
+            </div>
+            <div class="optioncontainer">
+                <div class="optionall option1">A:
+                    <div class="optionA optionchoice">
+                    </div>
+                </div>
+                <div class="optionall option2">B:
+                    <div class="optionB optionchoice">
+                        
+                    </div>
+                </div>
+                <div class="optionall option3">C:
+                    <div class="optionC optionchoice">
+                        
+                    </div>
+                </div>
+                <div class="optionall option4">D:
+                    <div class="optionD optionchoice">
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="buttons">
+                <div class="next">
+                    <button>Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

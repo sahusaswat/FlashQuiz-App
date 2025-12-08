@@ -254,7 +254,6 @@ ball.addEventListener('click', () => {
     startingcontainer.classList.remove("darkmodestartcon");
     start.classList.remove('darkmodestart');
     quiznamestart.classList.remove('darkmodeh1start');
-    /* Ending darkmode fix*/
     endingcontainer.classList.remove('enddarkmode');
     quizendh1.classList.remove('darkmodeh1');
     achievedscore.classList.remove('endarkmode');

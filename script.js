@@ -31,7 +31,7 @@ const quizendh1 = document.querySelector(".quizendh1 h1");
 const quiznamestart = document.querySelector(".quiznamestart h1");
 let currentquestionIndex = 0;
 let currentquestionserialnumber = 1;
-let timerinterval; 3
+let timerinterval; 
 let scores = 0;
 let highscore = localStorage.getItem('highscore') || 0;
 let savedmode = localStorage.getItem('mode');
@@ -103,7 +103,6 @@ function countdown() {
     if (countdowns < 0) {
       clearInterval(timerinterval);
       timer.innerHTML = `Times up !`
-      timer.style.color = 'red'
       optionall.forEach(opt => {
         if (opt.textContent === questionanswerset[currentquestionIndex].answer) {
           opt.classList.add('correct');
